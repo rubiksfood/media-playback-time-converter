@@ -1,0 +1,142 @@
+:root {
+  --light-grey: #f5f5f5;
+  --dark-blue: #030303;
+  --bkg-blue: #101060;
+  --light-yellow: #ffd260;
+  --dark-yellow: #ba7813;
+}
+
+/* ---------- Base ---------- */
+
+body {
+  font-family: "Lato", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  background-color: var(--bkg-blue);
+  color: var(--light-grey);
+}
+
+/* Let Bootstrap handle layout widths */
+.container {
+  max-width: 860px;
+  margin-top: 30px;
+  margin-bottom: 40px;
+}
+
+/* ---------- Typography ---------- */
+
+header {
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+p,
+label {
+  font-size: 14px;
+}
+
+.help-block {
+  font-size: 13px;
+  color: #ddd;
+}
+
+hr {
+  margin: 15px 0;
+}
+
+/* ---------- Panels ---------- */
+
+.panel {
+  background-color: #ffffff;
+  color: var(--dark-blue);
+  border-radius: 4px;
+}
+
+.panel-heading {
+  font-weight: 600;
+}
+
+.panel-success > .panel-heading {
+  background-color: #e6f4ea;
+  color: #1e4620;
+}
+
+/* ---------- Form ---------- */
+
+.form-control {
+  height: 38px;
+  font-size: 14px;
+}
+
+.form-control:focus {
+  border-color: var(--dark-yellow);
+  box-shadow: 0 0 0 2px rgba(186, 120, 19, 0.2);
+}
+
+label {
+  font-weight: 600;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn-primary {
+  background-color: var(--light-yellow);
+  border-color: var(--dark-yellow);
+  color: var(--dark-blue);
+  font-weight: 600;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--dark-yellow);
+  border-color: var(--dark-yellow);
+  color: #fff;
+}
+
+.btn-default {
+  font-weight: 600;
+}
+
+/* ---------- Results ---------- */
+
+#results h4 {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+#results {
+  margin: 0;
+}
+
+.results-actions {
+  margin-top: 10px;
+}
+
+.footer {
+  margin-top: 10px;
+}
+
+.results-subline {
+  margin: 0 0 12px 0;
+}
+
+.results-list {
+  margin: 0;
+}
+
+.results-list dt {
+  font-weight: 600;
+}
+
+.results-list dd {
+  margin: 0 0 10px 0;
+}
+
+/* Alerts */
+
+.alert-danger {
+  font-size: 14px;
+}
