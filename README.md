@@ -2,7 +2,7 @@
 
 A single-page web application that calculates how long a video or podcast will take to watch or listen to at different playback speeds.
 
-This project started as my first attempt at solving a real-world problem and was iteratively improved through refactoring, accessibility enhancements, UX improvements, and structured manual testing.
+This project began as a small real-world utility and evolved into a focused exercise in testable design, manual QA practices, and accessibility-aware development. It was iteratively improved through refactoring, defect discovery, accessibility enhancements, UX improvements, and structured manual testing aligned with ISTQB Foundation Level principles.
 
 ---
 
@@ -114,11 +114,9 @@ Testing focused on:
 
 
 **Clipboard Testing Note:**  
-For manual testing purposes, the application supports a URL parameter to simulate clipboard failures.
+For manual testing purposes, the application supports a URL parameter to simulate clipboard failures. Appending `?failClipboard` to the application URL forces the copy-to-clipboard action to fail, allowing verification of error handling and accessible feedback without relying on browser or OS-level permission changes. This parameter is intended solely for testing and has no effect during normal usage.  
 
-Appending `?failClipboard` to the application URL forces the copy-to-clipboard action to fail, allowing verification of error handling and accessible feedback without relying on browser or OS-level permission changes.
-
-This parameter is intended solely for testing and has no effect during normal usage.
+This project was used deliberately to practise thinking like a tester: identifying risk areas, designing meaningful boundary tests, and validating observable behaviour rather than implementation details.  
 
 
 📄 Full testing details are documented in [`TESTING.md`](./TESTING.md)

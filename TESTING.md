@@ -223,15 +223,13 @@ Testing was concluded when:
 
 ## 11. Conclusion
 
-Manual testing confirmed that the application:
-- Correctly normalises time input
-- Handles boundary conditions reliably
-- Provides accessible user feedback
-- Meets functional and usability requirements
+Manual testing confirmed that the application behaves consistently with its defined system behaviour and handles boundary, edge, and negative cases reliably.
 
-This testing activity demonstrates the practical application of **ISTQB Foundation Level testing principles** in a real-world personal project.
+Testing activities focused on **risk-prone logic** (time normalisation and arithmetic), **user-visible behaviour**, and **accessibility outcomes**, rather than implementation details.
+
+This project demonstrates the practical application of **ISTQB Foundation Level testing principles** in a real-world context, including test design, defect identification, root cause analysis, and re-testing.
 
 ---
 
 **Test Status:** ✅ Complete  
-**Overall Quality Assessment:** Fit for purpose
+**Overall Quality Assessment:** ✅ Fit for purpose

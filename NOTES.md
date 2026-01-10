@@ -3,7 +3,7 @@
 ## Project Overview
 Single-page web application that calculates how long a video or podcast will take to watch/listen to at different playback speeds.
 
-The project began as my first attempt at solving a real-world problem end-to-end and has been incrementally improved through refactoring, bug fixing, accessibility enhancements, and UX improvements.
+The project began as a small real-world utility and was intentionally evolved to explore how **design and refactoring decisions affect testability, reliability, and defect discovery**.
 
 **System Behaviour**  
 The application accepts any non-negative integer values for hours, minutes, and seconds. Input values are not constrained to conventional clock limits; instead, all time input is internally normalised by converting it into total seconds. Calculations are performed exclusively using total seconds and the selected playback speed, after which results are converted back into a canonical hours–minutes–seconds format (as well as a digital format) for display. Negative values, missing required input, and zero-duration input are rejected with accessible inline error messages.
@@ -27,6 +27,8 @@ The application accepts any non-negative integer values for hours, minutes, and 
 - Simpler logic
 - Fewer edge cases
 - Easier to test and refactor
+
+This approach also made boundary value analysis and defect reproduction significantly simpler during manual testing.  
 
 ---
 
